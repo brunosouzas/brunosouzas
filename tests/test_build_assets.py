@@ -26,7 +26,7 @@ FIND_ME_LINKS = [
     ("https://www.linkedin.com/in/brunosouzas", "link-linkedin", "LinkedIn"),
     ("mailto:brunosouzas@gmail.com", "link-email", "Email"),
 ]
-# SHA-256 of each file in assets/design-system/ as @brunosouzas/design-system@0.12.0's cover command writes it
+# SHA-256 of each file in assets/design-system/ as @brunosouzas/signwright@0.20.0's cover command writes it
 # (the refresh command in AGENTS.md). CI never rebuilds these files, so this pin is what proves they are the
 # package's output, unedited. A refresh to a new pinned version updates these hashes in the same change.
 DESIGN_SYSTEM_SHA256 = {

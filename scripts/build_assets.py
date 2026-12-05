@@ -3,7 +3,7 @@
 
 The source in assets/site/ is a copy from the brunosouzas.com repository, so
 the profile carries the same identity as the site (the v2 identity of the
-design system @brunosouzas/design-system). This script draws:
+design system @brunosouzas/signwright). This script draws:
 
 - assets/header.svg: the site's share image (assets-src/og/og-en.svg in the
   brunosouzas.com repository, the source of its /og.image.png), unchanged: the

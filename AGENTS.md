@@ -2,7 +2,7 @@
 
 ## Purpose
 
-GitHub profile repository: its README is the page shown on github.com/brunosouzas. It has three parts, all in the brand of brunosouzas.com (the v2 identity of the design system `@brunosouzas/design-system`): the header (the site's home banner), the latest articles as a list (cover thumbnail beside the title, date and description, as the site lists them), and "Find me", a row of icon-only links (brunosouzas.com, LinkedIn, Email). Anything else lives on the site.
+GitHub profile repository: its README is the page shown on github.com/brunosouzas. It has three parts, all in the brand of brunosouzas.com (the v2 identity of the design system signwright, `@brunosouzas/signwright`): the header (the site's home banner), the latest articles as a list (cover thumbnail beside the title, date and description, as the site lists them), and "Find me", a row of icon-only links (brunosouzas.com, LinkedIn, Email). Anything else lives on the site.
 
 Stack: Markdown, SVG, Python 3 (standard library only, `unittest`), GitHub Actions
 Delivery: A live
@@ -18,19 +18,19 @@ No dependency manifest: the scripts use only the Python standard library. The wo
 
 - [README.md](README.md): the profile page. The block between `<!-- articles:start -->` and `<!-- articles:end -->` is generated; do not edit it by hand.
 - `assets/site/`: `og-en.svg`, a copy of `assets-src/og/og-en.svg` in the brunosouzas.com repository, the source of the site's share image (`/og.image.png`). Refresh it by copying again, byte for byte, when the share image changes; never edit it here.
-- `assets/design-system/`: the "Find me" icons, `link-<icon>.svg` and `link-<icon>-dark.svg` for `brunosouzas` (the site's b symbol, never the `website` globe), `linkedin` and `email`: the design system's link icons (`linkIcon`, 46x46, light and dark surface) as `@brunosouzas/design-system@0.12.0`'s cover command writes them, the same icons as stackledger's home links. They are rendered outside this repository and copied here byte for byte; never edit them here. To refresh them (a new pinned version), run this in an empty folder outside the repository, then copy `out/*.svg` into `assets/design-system/` and update `DESIGN_SYSTEM_SHA256` in the tests with the new files' SHA-256 (the tests pin each icon to the package's output):
+- `assets/design-system/`: the "Find me" icons, `link-<icon>.svg` and `link-<icon>-dark.svg` for `brunosouzas` (the site's b symbol, never the `website` globe), `linkedin` and `email`: the design system's link icons (`linkIcon`, 46x46, light and dark surface) as `@brunosouzas/signwright@0.20.0`'s cover command writes them, the same icons as stackledger's home links. They are rendered outside this repository and copied here byte for byte; never edit them here. To refresh them (a new pinned version), run this in an empty folder outside the repository, then copy `out/*.svg` into `assets/design-system/` and update `DESIGN_SYSTEM_SHA256` in the tests with the new files' SHA-256 (the tests pin each icon to the package's output):
 
   ```sh
   set -eu
   mkdir -p out  # the cover command does not create folders
-  DS=@brunosouzas/design-system@0.12.0
+  DS=@brunosouzas/signwright@0.20.0
   for row in "brunosouzas|brunosouzas.com|brunosouzas.com icon: the brand symbol, a b with a moon." "linkedin|LinkedIn|LinkedIn icon." "email|Email|Email icon."; do
     icon=${row%%|*}; rest=${row#*|}; title=${rest%%|*}; desc=${rest#*|}
     for surface in light dark; do
       suffix=; [ "$surface" = dark ] && suffix=-dark
       printf '{"id":"link-%s%s","format":"icon","title":"%s","description":"%s","pieces":[{"piece":"linkIcon","icon":"%s","surface":"%s"}]}\n' \
         "$icon" "$suffix" "$title" "$desc" "$icon" "$surface" > "link-$icon$suffix.json"
-      npx --yes --package "$DS" brunosouzas-cover "link-$icon$suffix.json" --out "out/link-$icon$suffix.svg"
+      npx --yes --package "$DS" signwright-cover "link-$icon$suffix.json" --out "out/link-$icon$suffix.svg"
     done
   done
   ```
