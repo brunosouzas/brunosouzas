@@ -13,7 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import build_assets as ba  # noqa: E402
 
 COVER = (ba.SOURCE / "stackledger-card.svg").read_text(encoding="utf-8")  # any cover of the site
-FONT_FACE = "@font-face{font-family:'Source Sans 3';font-weight:550 799;src:url(data:font/ttf;base64,AAEAAA==) format('truetype')}"
+FONT_FACE = "@font-face{font-family:'IBM Plex Sans';font-weight:550 799;src:url(data:font/ttf;base64,AAEAAA==) format('truetype')}"
 SVG = "{http://www.w3.org/2000/svg}"
 ARTICLES = ba.ROOT / "assets" / "articles"
 DESIGN_SYSTEM = ba.ROOT / "assets" / "design-system"  # the header and the link icons, as the design system's cover command writes them
@@ -121,7 +121,7 @@ class Problems(unittest.TestCase):
         self.assertEqual(ba.problems("<svg><s:script>x()</s:script></svg>"), ["not well-formed XML"])
 
     def test_accepts_fonts_embedded_as_the_design_system_writes_them(self):
-        # The site's v2 covers carry a per-image subset of Source Sans 3 (design system ADR 0008).
+        # The site's covers carry a per-image subset of IBM Plex (design system ADR 0008).
         self.assertEqual(ba.problems(f'<svg><style>{FONT_FACE}</style><rect clip-path="url(#c)"/></svg>'), [])
 
 
@@ -209,6 +209,20 @@ class GeneratedSvgs(unittest.TestCase):
         for name, svg in ba.generated().items():
             with self.subTest(name):
                 self.assertEqual((ba.PROJECTS / name).read_text(encoding="utf-8"), svg)
+
+
+class Tenavu(unittest.TestCase):
+    """The tenavu section shows the organization's own banner. Only the markup here is checked: nothing sees a
+    file renamed in tenavu/.github."""
+
+    def test_is_the_organization_banner_linked_to_it(self):
+        raw = "https://raw.githubusercontent.com/tenavu/.github/main/brand/svg"
+        self.assertIn(
+            '### tenavu\n\n<a href="https://github.com/tenavu"><picture><source media="(prefers-color-scheme: dark)" '
+            f'srcset="{raw}/banner-dark.svg"><img src="{raw}/banner-light.svg" width="100%" '
+            'alt="tenavu: open-source building blocks for Mule 4"></picture></a>\n',
+            README,
+        )
 
 
 class FindMe(unittest.TestCase):
