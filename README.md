@@ -16,9 +16,9 @@
 
 ### tenavu
 
-<a href="https://github.com/tenavu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tenavu/.github/main/brand/svg/banner-dark.svg"><img src="https://raw.githubusercontent.com/tenavu/.github/main/brand/svg/banner-light.svg" width="100%" alt="tenavu: open-source building blocks for Mule 4"></picture></a>
+<a href="https://tenavu.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tenavu/.github/main/brand/svg/banner-dark.svg"><img src="https://raw.githubusercontent.com/tenavu/.github/main/brand/svg/banner-light.svg" width="100%" alt="tenavu: open-source building blocks for Mule 4"></picture></a>
 
-Structured logs, errors and audit for Mule 4 that follow one contract, Claude Code plugins and local developer tools. [tenavu.com](https://tenavu.com)
+Structured [logs](https://tenavu.com/logger/), [errors](https://tenavu.com/errors/) and [audit](https://tenavu.com/audit/) for Mule 4 that follow one contract, [Claude Code plugins](https://tenavu.com/skills/) and [local developer tools](https://tenavu.com/tools/). More at [tenavu.com](https://tenavu.com/).
 
 ### Find me
 

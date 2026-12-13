@@ -2,7 +2,7 @@
 
 ## Purpose
 
-GitHub profile repository: its README is the page shown on github.com/brunosouzas. It has five parts, all in the brand of brunosouzas.com (the design system signwright, `@brunosouzas/signwright`): the header (the slogan and the chip), the two latest articles as a list (cover thumbnail beside the title, date and description, as the site lists them), two open source projects in the same form, tenavu (its banner and one sentence), and "Find me", a row of icon-only links (brunosouzas.com, LinkedIn, Email). Anything else lives on the site.
+GitHub profile repository: its README is the page shown on github.com/brunosouzas. It has five parts, all in the brand of brunosouzas.com (the design system signwright, `@brunosouzas/signwright`): the header (the slogan and the chip), the two latest articles as a list (cover thumbnail beside the title, date and description, as the site lists them), two open source projects in the same form, tenavu (its banner and one sentence, linked to the pages of tenavu.com), and "Find me", a row of icon-only links (brunosouzas.com, LinkedIn, Email). Anything else lives on the site.
 
 Stack: Markdown, SVG, Python 3 (standard library only, `unittest`), GitHub Actions
 Delivery: A live

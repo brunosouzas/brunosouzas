@@ -215,13 +215,19 @@ class Tenavu(unittest.TestCase):
     """The tenavu section shows the organization's own banner. Only the markup here is checked: nothing sees a
     file renamed in tenavu/.github."""
 
-    def test_is_the_organization_banner_linked_to_it(self):
+    def test_is_the_organization_banner_linked_to_its_site(self):
         raw = "https://raw.githubusercontent.com/tenavu/.github/main/brand/svg"
         self.assertIn(
-            '### tenavu\n\n<a href="https://github.com/tenavu"><picture><source media="(prefers-color-scheme: dark)" '
+            '### tenavu\n\n<a href="https://tenavu.com/"><picture><source media="(prefers-color-scheme: dark)" '
             f'srcset="{raw}/banner-dark.svg"><img src="{raw}/banner-light.svg" width="100%" '
             'alt="tenavu: open-source building blocks for Mule 4"></picture></a>\n',
             README,
+        )
+
+    def test_links_the_page_of_each_product(self):
+        section = README[README.index("### tenavu"): README.index("### Find me")]
+        self.assertEqual(
+            re.findall(r"https://tenavu\.com/([a-z]*)", section), ["", "logger", "errors", "audit", "skills", "tools", ""]
         )
 
 
