@@ -1,92 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img" aria-labelledby="pfa-t pfa-d" font-family="'Source Sans 3', 'Helvetica Neue', Helvetica, Arial, sans-serif">
   <title id="pfa-t">Cover: Write in Obsidian, Publish on Your Own Site</title>
-  <desc id="pfa-d">Illustration. A folder labelled blog/ holds Markdown notes; one note flies out of it, along a dashed trail, into a browser window whose address is /blog/ and which shows the same note as a web page. A price tag reading $0 hangs from the browser: one folder of the Obsidian vault becomes the blog, for free.</desc>
+  <desc id="pfa-d">Illustration. A memory stick with three notes in its cells, cut by the left edge. A line leaves it and carries one more note to the right.</desc>
   <defs><clipPath id="pfa-c"><rect width="800" height="420" rx="24"/></clipPath></defs>
-  <g clip-path="url(#pfa-c)"><svg x="0" y="0" width="800" height="420" viewBox="0 0 800 420"><style>@font-face{font-family:'Source Code Pro';font-weight:550 900;font-style:normal;src:url(data:font/ttf;base64,AAEAAAAOAIAAAwBgQkFTRVT/bgMAAAIwAAAARkdQT1NEdEx1AAABBAAAAB5HU1VCkw2CAgAAAYgAAAA0T1MvMlwbuBMAAAJ4AAAAYGNtYXAATwB0AAAB9AAAADxnYXNwAAAAEAAAAOwAAAAIZ2x5ZgspTdkAAALYAAAA8GhlYWQiGzD8AAABvAAAADZoaGVhBjMAeQAAAWQAAAAkaG10eAKQAGMAAAD0AAAACGxvY2EAOwB4AAAA/AAAAAhtYXhwADcCXgAAASQAAAAgbmFtZUaVYFAAAAPIAAAB9nBvc3T/0QAzAAABRAAAACAAAQAB//8ADwJYACMAOABAAAAAAAA7AHgAAQAAAAoAHAAcAAFERkxUAAgABAAAAAD//wAAAAAAAAABAAAAAwH4ACoAYgAGAAEAAAAAAAAAAAAAAAAAAwADAAMAAAAAAAD/zgAyAAAAAQAAAAAAAAAAAAAAAAAAAAAAAQAAA9j+7wAAAlj/MP8wAygAAQAAAAAAAAAAAAAAAAAAAAEAAQAAAAoAMgAyAARERkxUAB5jeXJsABpncmVrABpsYXRuABoAAAAAAAQAAAAA//8AAAAAAAEAAAACCsBhtnRzXw889QAHA+gAAAAA4FM3dAAAAADgUquK/zD+OgMoBCQAAQADAAIAAAAAAAAAAAACAAAAAwAAABQAAwABAAAAFAAEACgAAAAGAAQAAQACACQAMP//AAAAJAAw////3v/RAAEAAAAAAAAAAQAAAAgAAAA0AAQABERGTFQAGmN5cmwAGmdyZWsAGmxhdG4AGgAGAAAAAAABAAIADAAIAAEAAAAB/1YAAmlkZW9yb21uAAAAAwJYArwABQAAAooCWAAAAEsCigJYAAABXgAyASkAAAILBwkDBAMCAgQAAAABAAAAAAAAAAAAAAAAQURCTwAgACQAMALu/wYAAAPYARFgAAGfAAAAAAHwApQAAAAgAAMAAwA4//QCIAKHAAsAGwAnAAAFIiY1NDYzMhYVFAYnMjY2NTQmJiMiBgYVFBYWNyImNTQ2MzIWFRQGASxuhoZuboaGbiAzHh4zIB80Hh40Hx8sLB8gKysMq6GipaWioatyKGBSU1wmJlxTUmAokCoiIykpIyIqAAEAQP+SAgsC6QArAAA3NxYWMzI1NC4ENTQ2NzUzFRYWFwcmJiMiFRQeBBUUBgcVIzUmJkBAL1cvSipDSkMqWExiNE0fSSM/KUUqQktCKldTYjFoc2QdIS0VHRkcKj4uQVYMg4IHKyBUGRkuEhkXHSk+Lj9dDpWSBSkAAAAHAFoAAwABBAkAAACMARAAAwABBAkAAQAeAPIAAwABBAkAAgAIAOoAAwABBAkAAwBGAKQAAwABBAkABAAoAHwAAwABBAkABQBYACQAAwABBAkABgAkAAAAUwBvAHUAcgBjAGUAQwBvAGQAZQBQAHIAbwAtAEIAbwBsAGQAVgBlAHIAcwBpAG8AbgAgADIALgAwADQAMgA7AGgAbwB0AGMAbwBuAHYAIAAxAC4AMQAuADAAOwBtAGEAawBlAG8AdABmAGUAeABlACAAMgAuADYALgAwAFMAbwB1AHIAYwBlACAAQwBvAGQAZQAgAFAAcgBvACAAQgBvAGwAZAAyAC4AMAA0ADIAOwBBAEQAQgBPADsAUwBvAHUAcgBjAGUAQwBvAGQAZQBQAHIAbwAtAEIAbwBsAGQAOwBBAEQATwBCAEUAQgBvAGwAZABTAG8AdQByAGMAZQAgAEMAbwBkAGUAIABQAHIAbwCpACAAMgAwADIAMwAgAEEAZABvAGIAZQAgACgAaAB0AHQAcAA6AC8ALwB3AHcAdwAuAGEAZABvAGIAZQAuAGMAbwBtAC8AKQAsACAAdwBpAHQAaAAgAFIAZQBzAGUAcgB2AGUAZAAgAEYAbwBuAHQAIABOAGEAbQBlACAgGABTAG8AdQByAGMAZSAZAAA=) format('truetype')}
-@font-face{font-family:'Source Sans 3';font-weight:550 799;font-style:normal;src:url(data:font/ttf;base64,AAEAAAAPAIAAAwBwQkFTRVT/bgMAAAIUAAAARkdERUYAEQAFAAABFAAAABZHUE9TBwXu2wAAAxAAAAD2R1NVQpMNggIAAAGoAAAANE9TLzJdVXjjAAACsAAAAGBjbWFwAO4BhQAAAlwAAABUZ2FzcAAAABAAAAD8AAAACGdseWYuY7jfAAAECAAAAdpoZWFkJaPT0AAAAdwAAAA2aGhlYQnUBYUAAAGEAAAAJGhtdHgLoQElAAABLAAAABhsb2NhAdEBdgAAAQQAAAAObWF4cAAgAPgAAAFEAAAAIG5hbWVEl156AAAF5AAAAeZwb3N0/9EAMgAAAWQAAAAgAAEAAf//AA8AAAAAADEAlwCzAN8A7QAAAAEAAAAMAAAAAAAAAAIAAQABAAQAAQAAArIAUAI9AEECFgAiAR4AQQIrACQBUwANAAEAAAAGAJAADABkAAkAAQAAAAAAAAAAAAAAAAAEAAMAAwAAAAAAAP/OADIAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAD6P66AAAImP18/iwIbQABAAAAAAAAAAAAAAAAAAAABgABAAAACgAyADIABERGTFQAHmN5cmwAGmdyZWsAGmxhdG4AGgAAAAAABAAAAAD//wAAAAAAAQAAAAMNTyuOOd1fDzz1AAcD6AAAAADgSzl4AAAAAOBRSYr9fP7ECG0D2wABAAMAAgAAAAAAAAABAAAACAAAADQABAAEREZMVAAaY3lybAAaZ3JlawAabGF0bgAaAAYAAAAAAAEAAgAMAAgAAQAAAAH/VgACaWRlb3JvbW4AAAAAAAIAAAADAAAAFAADAAEAAAAUAAQAQAAAAAwACAACAAQALwBiAGcAbABv//8AAAAvAGIAZwBsAG/////W/5//m/+X/5UAAQAAAAAAAAAAAAAAAAADAikCvAAFAAACigJYAAAASwKKAlgAAAFeADIBKQAAAgsIAwMEAwICBAAAAAEAAAAAAAAAAAAAAABBREJPACAALwBvA+j+ugAAA+gBRiAAAZ8AAAAAAfAClAAAACAABQABAAAACgAwAD4ABERGTFQAGmN5cmwAGmdyZWsAGmxhdG4AGgAEAAAAAP//AAEAAAABa2VybgAIAAAAAQAAAAEABAAJAAgAAwCAADoADAABAAIAAAAIAAIAEAAAAAAAnAAYAAEABAABAAIAAQAEAAEAAgAEAAIAAAADAAEAAQACAAAACAACACAABAAAADYAKAACAAQAAP/uABwAAAAAAAAAAAAAAAEAAgACAAMAAQACAAQAAwAAAAEAAgABAAMAAQABAAEAAgAAAAgAAgAWAAQAAAAoABwAAQADAAD/8P/2AAEAAQAFAAEAAgADAAIAAAABAAIAAAAAAAIAQf/0AhYCvQAUAB8AAAUiJicjByMRMxUHNjYzMhYWFRQGBicyNjU0IyIHFRYWAUUhQx0EDHOTBB1EIjxYLzxfWCY2ViwpFCgMISA1Ar2sTBodPnFMVXk/eEZMhi3LEg4AAwAi/y0CBwH8AC8AOwBKAAAXIiYmNTQ3NSYmNTQ2NzUmJjU0NjYzMhczFSMVFhUUBgYjIicGFRQWMzMyFhUUBgYDMjY1NCYjIgYVFBYTMjY1NCYjIyImJwYVFBbyOl44RxMbIBgaKTpeNSwhtVMUNFg3HR8SIilQXGFEfEodJycdHScnKTJAJyUzGSEMGz3TGjgsPCgEDSgfGzIQBBJEKzxPKAxrBBolOEkkCg8WExI7QzNRLgHJKikoKCgoKSr+kyQZFxADAxgZHB0AAQBB//UBEgK9AA8AABciJjURMxEUFjMyNjcXBgbITDuTEQoEBwYSDCULWkwCIv3YGBIBAWwFBwACACT/9AIHAfwADwAbAAAFIiYmNTQ2NjMyFhYVFAYGJzI2NTQmIyIGFRQWARY/b0REbz8/bkREbj8tLi4tLi0tDD11UlN0PT10U1J1PXdNQEFMTEFATQAAAQAN/2ABNgLGAAMAABcTMwMNyWDJoANm/JoAAAAAAAAHAFoAAwABBAkAAACMAQAAAwABBAkAAQAaAOYAAwABBAkAAgAIAN4AAwABBAkAAwBCAJwAAwABBAkABAAkAHgAAwABBAkABQBYACAAAwABBAkABgAgAAAAUwBvAHUAcgBjAGUAUwBhAG4AcwAzAC0AQgBvAGwAZABWAGUAcgBzAGkAbwBuACAAMwAuADAANQAyADsAaABvAHQAYwBvAG4AdgAgADEALgAxAC4AMAA7AG0AYQBrAGUAbwB0AGYAZQB4AGUAIAAyAC4ANgAuADAAUwBvAHUAcgBjAGUAIABTAGEAbgBzACAAMwAgAEIAbwBsAGQAMwAuADAANQAyADsAQQBEAEIATwA7AFMAbwB1AHIAYwBlAFMAYQBuAHMAMwAtAEIAbwBsAGQAOwBBAEQATwBCAEUAQgBvAGwAZABTAG8AdQByAGMAZQAgAFMAYQBuAHMAIAAzAKkAIAAyADAAMgAzACAAQQBkAG8AYgBlACAAKABoAHQAdABwADoALwAvAHcAdwB3AC4AYQBkAG8AYgBlAC4AYwBvAG0ALwApACwAIAB3AGkAdABoACAAUgBlAHMAZQByAHYAZQBkACAARgBvAG4AdAAgAE4AYQBtAGUAICAYAFMAbwB1AHIAYwBlIBkAAA==) format('truetype')}</style>
-  <defs>
+  <g clip-path="url(#pfa-c)"><svg x="0" y="0" width="800" height="420" viewBox="0 0 800 420"><defs>
     <clipPath id="wiop-frame">
       <rect width="800" height="420" />
     </clipPath>
   </defs>
   <rect width="800" height="420" fill="#F5C9DA" />
   <g clip-path="url(#wiop-frame)">
-    <g fill="none" stroke="#E0ABC0" stroke-width="2">
-      <circle cx="400" cy="215" r="90" />
-      <circle cx="400" cy="215" r="118" />
-      <circle cx="400" cy="215" r="146" />
-      <circle cx="400" cy="215" r="174" />
-      <circle cx="400" cy="215" r="202" />
-      <circle cx="400" cy="215" r="230" />
-      <circle cx="400" cy="215" r="258" />
-      <circle cx="400" cy="215" r="286" />
-      <circle cx="400" cy="215" r="314" />
-      <circle cx="400" cy="215" r="342" />
-      <circle cx="400" cy="215" r="370" />
-      <circle cx="400" cy="215" r="398" />
-      <circle cx="400" cy="215" r="426" />
-      <circle cx="400" cy="215" r="454" />
-    </g>
+    <g fill="none" stroke="#E0ABC0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   </g>
   <g stroke="#121212" stroke-width="4" stroke-linejoin="round">
-    <path d="M262,150 C300,96 370,100 394,150" fill="none" stroke="#121212" stroke-width="4" stroke-linecap="round" stroke-dasharray="9 8" />
-    <path d="M397.47,136.44 L394,150 L381.25,144.23" fill="none" stroke="#121212" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-    <path d="M104,173.5 L104,158.2 Q104,148 114.2,148 L160.1,148 Q168.6,148 172,156.5 L177.1,173.5 L255.3,173.5 Q265.5,173.5 265.5,183.7 L265.5,316.3 L104,316.3 Z" fill="#D7D1C5" />
-    <rect x="124.4" y="141.2" width="81.6" height="102" rx="8" fill="#FFFFFF" transform="rotate(-8 165.2 192.2)" />
-    <rect x="160.1" y="134.4" width="81.6" height="102" rx="8" fill="#FFFFFF" transform="rotate(6 200.9 185.4)" />
-    <path d="M98.9,202.4 Q98.9,192.2 109.1,192.2 L260.4,192.2 Q270.6,192.2 270.6,202.4 L265.5,316.3 L104,316.3 Z" fill="#FFFFFF" />
-    <rect x="292" y="170" width="80" height="88" rx="14" fill="#FFFFFF" />
-    <g stroke-width="3" />
-    <g fill="none" stroke-width="3.5" stroke-linecap="round" />
-    <g stroke="none" fill="#D7D1C5">
-      <rect x="314" y="202" width="34" height="10" rx="5" />
-      <rect x="314" y="226" width="24" height="10" rx="5" />
-      <rect x="314" y="250" width="30" height="10" rx="5" />
-    </g>
-    <rect x="400" y="140" width="210" height="170" rx="12" fill="#FFFFFF" />
-    <path d="M400,170 H610" fill="none" />
-    <circle cx="418" cy="155" r="5" fill="#FFFFFF" stroke-width="2.5" />
-    <circle cx="434" cy="155" r="5" fill="#FFFFFF" stroke-width="2.5" />
-    <circle cx="450" cy="155" r="5" fill="#FFFFFF" stroke-width="2.5" />
-    <rect x="420" y="186" width="170" height="40" rx="8" fill="#F6F3EC" stroke-width="3" />
-    <rect x="420" y="240" width="126" height="10" rx="5" fill="#D7D1C5" stroke="none" />
-    <rect x="420" y="258" width="84" height="10" rx="5" fill="#D7D1C5" stroke="none" />
-    <path d="M598,262 C584,276 620,294 638,290" fill="none" stroke="#121212" stroke-width="4" />
-    <path d="M638,266 L688,266 Q698,266 698,276 L698,304 Q698,314 688,314 L638,314 L618,290 Z" fill="#FFFFFF" />
-    <circle cx="634" cy="290" r="5" fill="#121212" stroke="none" />
-    <rect x="141.5" y="298" width="87" height="36" rx="18" fill="#FFFFFF" />
-    <rect x="499.5" y="122" width="97" height="36" rx="18" fill="#FFFFFF" />
+    <path d="M563 217L820 217" fill="none" stroke="#121212" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M-120 131a20 20 0 0 1 20 -20h640a20 20 0 0 1 20 20V198a19 19 0 0 0 0 38V317H280v-28h-34v28H-120V236a19 19 0 0 0 0 -38Z" fill="#FFFFFF" stroke="#121212" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M-86 289v12M-48 289v12M-10 289v12M28 289v12M66 289v12M104 289v12M142 289v12M180 289v12M218 289v12M332 289v12M370 289v12M408 289v12M446 289v12M484 289v12M522 289v12" fill="none" stroke="#121212" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="-52" y="143" width="88" height="94" rx="11" stroke-width="8" fill="none" stroke="#D7D1C5" />
+    <rect x="62" y="143" width="88" height="94" rx="11" stroke-width="8" fill="#FFFFFF" stroke="#121212" />
+    <path d="M84 175h44M84 203h26" fill="none" stroke="#121212" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="176" y="143" width="88" height="94" rx="11" stroke-width="8" fill="#FFFFFF" stroke="#121212" />
+    <path d="M198 175h44M198 203h26" fill="none" stroke="#121212" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="290" y="143" width="88" height="94" rx="11" stroke-width="8" fill="#FFFFFF" stroke="#121212" />
+    <path d="M312 175h44M312 203h26" fill="none" stroke="#121212" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="404" y="143" width="88" height="94" rx="11" stroke-width="8" fill="none" stroke="#D7D1C5" />
+    <rect x="608" y="167" width="128" height="100" rx="18" fill="#FFFFFF" stroke="#121212" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M636.16 199h71.68M636.16 235h40.96" fill="none" stroke="#121212" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
     <g data-piece="signature">
-      <g data-piece="mira" transform="translate(718.5 396) scale(0.25)" stroke="none">
-        <g>
-          <path d="M-16 -44 L-34 0 M16 -44 L34 0" stroke="#121212" stroke-width="8" stroke-linecap="round" />
-          <rect x="-44" y="-6" width="20" height="7" rx="3.5" fill="#121212" />
-          <rect x="24" y="-6" width="20" height="7" rx="3.5" fill="#121212" />
-          <g transform="translate(0,-90) rotate(-40)">
-            <rect x="-74" y="-3.5" width="74" height="7" rx="3.5" fill="#121212" />
-            <circle cx="-74" cy="0" r="8" fill="#121212" />
-            <path d="M14 -7 L96 0 L14 7 Z" fill="#E04E17" />
-          </g>
-          <circle cx="0" cy="-90" r="50" fill="#FFFFFF" stroke="#121212" stroke-width="8" stroke-linejoin="round" />
-          <g>
-            <rect x="-30" y="-104" width="60" height="32" rx="13.333333333333334" fill="#121212" />
-            <rect x="-15.3" y="-94.72" width="6.6" height="13.44" rx="3.3" fill="#FFC98A" />
-            <rect x="8.7" y="-94.72" width="6.6" height="13.44" rx="3.3" fill="#FFC98A" />
-          </g>
-          <path d="M-28 -137 Q0 -146 28 -137 Q11.200000000000001 -132 0 -114 Q-11.200000000000001 -132 -28 -137 Z" fill="#E04E17" stroke="#121212" stroke-width="5" stroke-linejoin="round" />
-        </g>
-      </g>
-      <g transform="translate(752 362.13) scale(0.75)">
-        <rect x="5" y="3" width="5.5" height="26" rx="2.75" fill="#121212" />
-        <circle cx="17.5" cy="20.5" r="7.3" fill="none" stroke="#121212" stroke-width="4.6" />
-        <circle cx="27.5" cy="9" r="2.8" fill="#E04E17" />
+      <g transform="translate(752 372) scale(0.75)" stroke="none">
+        <path d="M5.5 8.556 V20.8 A9.9 9.9 0 1 0 10.5 12.198 V8.556 A4.85 4.85 0 0 1 5.5 8.556 Z M10.5 20.8 A4.9 4.9 0 1 1 20.3 20.8 A4.9 4.9 0 1 1 10.5 20.8 Z" fill="#121212" fill-rule="evenodd" />
+        <circle cx="8" cy="4.4" r="3.35" fill="#121212" />
       </g>
     </g>
   </g>
-  <g font-size="19" font-weight="700" fill="#121212" text-anchor="middle">
-    <text x="666" y="298" font-family="'Source Code Pro', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="22">$0</text>
-    <text x="185" y="323">blog/</text>
-    <text x="548" y="147">/blog/</text>
-  </g>
+  <g font-size="19" font-weight="700" fill="#121212" text-anchor="middle" />
 </svg></g>
 </svg>

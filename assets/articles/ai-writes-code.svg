@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img" aria-labelledby="pfa-t pfa-d" font-family="'Source Sans 3', 'Helvetica Neue', Helvetica, Arial, sans-serif">
   <title id="pfa-t">Cover: What Remains for Software Developers When AI Writes Code?</title>
-  <desc id="pfa-d">Illustration. On the left, a developer&#x27;s spec sheet with a checklist, labelled You. In the middle, a hub (a dome with cable arms and two amber eyes on its screen) that writes code, labelled AI. On the right, the code it produced under a magnifying glass that finds a problem line, labelled You. Arrows run from the spec to the hub and from the hub to the review.</desc>
+  <desc id="pfa-d">Illustration. A large chip with the word AI sits on a thick line. On each side of the chip the line goes through an open door: what enters and what leaves passes a check.</desc>
   <defs><clipPath id="pfa-c"><rect width="800" height="420" rx="24"/></clipPath></defs>
-  <g clip-path="url(#pfa-c)"><svg x="0" y="0" width="800" height="420" viewBox="0 0 800 420"><style>@font-face{font-family:'Source Sans 3';font-weight:550 799;font-style:normal;src:url(data:font/ttf;base64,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) format('truetype')}</style>
+  <g clip-path="url(#pfa-c)"><svg x="0" y="0" width="800" height="420" viewBox="0 0 800 420"><style>@font-face{font-family:'IBM Plex Sans';font-weight:550 900;font-style:normal;src:url(data:font/ttf;base64,AAEAAAAOAIAAAwBgR0RFRgARAAIAAAEQAAAAFkdQT1MF7u2yAAAC9AAAAIBHU1VCkw2CAgAAAYwAAAA0T1MvMmqLis4AAAKUAAAAYGNtYXAAYwCWAAAB+AAAADxnYXNwABgAIwAAAQAAAAAQZ2x5ZuQwz3gAAAI0AAAAXmhlYWQ0IyPoAAABwAAAADZoaGVhC0EGUgAAAWgAAAAkaG10eAY1AGYAAAD0AAAADGxvY2EAGgAvAAAA7AAAAAhtYXhwABQAvAAAASgAAAAgbmFtZRkYM/UAAAN0AAABanBvc3T/wQBkAAABSAAAACAAAAAAABoALwHYACACrQAUAbAAMgABAAMACAAKABAAB///AA8AAQAAAAwAAAAAAAAAAQABAAIAAQABAAAAAQAAAAMAVAAHAGYABQABAAAAAAAAAAAAAAAAAAQAAQADAAAAAAAA/74AZAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAQB/u0AAAiU/s3+zQhwAAEAAAAAAAAAAAAAAAAAAAADAAEAAAAKADIAMgAEREZMVAAeY3lybAAaZ3JlawAabGF0bgAaAAAAAAAEAAAAAP//AAAAAAABAAAAAwGJ2oDeRl8PPPUACQPoAAAAAObi/RUAAAAA5uLg+f7N/u0IcAR+AAEACQACAAAAAAAAAAAAAgAAAAMAAAAUAAMAAQAAABQABAAoAAAABgAEAAEAAgBBAEn//wAAAEEASf///8D/uQABAAAAAAAAAAIAFAAAApkCugAHAAsAACEnIwcjEzMTASMDMwH7Mukymua84/69BU2gpqYCuv1GAjD+9wABADIAAAF+AroACwAAMzUzESM1IRUjETMVMlpaAUxaWnkByHl5/jh5AAAAAAQCbgK8AAUAAAKKAlgAAABLAooCWAAAAV4AZAE7CAECCwgDBQIDAAIDAAAAAQAAAAAAAAAAAAAAAElCTSABIABBAEkDDP8kASwEAQETIAABnwAAAAACDQK6AAAAIAACAAEAAAAKADAAPgAEREZMVAAaY3lybAAaZ3JlawAabGF0bgAaAAQAAAAA//8AAQAAAAFrZXJuAAgAAAABAAAAAQAEAAIACAABAAgAAgAcAAQAAAAuACQAAgADAAAACgAAAAAAAAAAAAEAAgABAAIAAQABAAIAAQACAAEAAgABAAEAAAAHAFoAAwABBAkAAABaALYAAwABBAkAAQAaAJwAAwABBAkAAgAIAJQAAwABBAkAAwA2AF4AAwABBAkABAAkADoAAwABBAkABQAaACAAAwABBAkABgAgAAAASQBCAE0AUABsAGUAeABTAGEAbgBzAC0AQgBvAGwAZABWAGUAcgBzAGkAbwBuACAAMwAuADAAMAA2AEkAQgBNACAAUABsAGUAeAAgAFMAYQBuAHMAIABCAG8AbABkADMALgAwADAANgA7AEkAQgBNACAAOwBJAEIATQBQAGwAZQB4AFMAYQBuAHMALQBCAG8AbABkAEIAbwBsAGQASQBCAE0AIABQAGwAZQB4ACAAUwBhAG4AcwBDAG8AcAB5AHIAaQBnAGgAdAAgADIAMAAxADgAIABJAEIATQAgAEMAbwByAHAALgAgAEEAbABsACAAcgBpAGcAaAB0AHMAIAByAGUAcwBlAHIAdgBlAGQALgAA) format('truetype')}</style>
   <defs>
     <clipPath id="awc-frame">
       <rect width="800" height="420" />
@@ -10,107 +10,24 @@
   </defs>
   <rect width="800" height="420" fill="#C5CDF2" />
   <g clip-path="url(#awc-frame)">
-    <g fill="none" stroke="#A5AEDA" stroke-width="2">
-      <circle cx="392" cy="222" r="90" />
-      <circle cx="392" cy="222" r="118" />
-      <circle cx="392" cy="222" r="146" />
-      <circle cx="392" cy="222" r="174" />
-      <circle cx="392" cy="222" r="202" />
-      <circle cx="392" cy="222" r="230" />
-      <circle cx="392" cy="222" r="258" />
-      <circle cx="392" cy="222" r="286" />
-      <circle cx="392" cy="222" r="314" />
-      <circle cx="392" cy="222" r="342" />
-      <circle cx="392" cy="222" r="370" />
-      <circle cx="392" cy="222" r="398" />
-      <circle cx="392" cy="222" r="426" />
-      <circle cx="392" cy="222" r="454" />
-    </g>
+    <g fill="none" stroke="#A5AEDA" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   </g>
   <g stroke="#121212" stroke-width="4" stroke-linejoin="round">
-    <rect x="118" y="136" width="128" height="170" rx="14" fill="#FFFFFF" />
-    <g stroke-width="3">
-      <rect x="140" y="182" width="22" height="22" rx="5" fill="#121212" />
-      <rect x="140" y="220" width="22" height="22" rx="5" fill="#121212" />
-      <rect x="140" y="258" width="22" height="22" rx="5" fill="#FFFFFF" />
-    </g>
-    <g fill="none" stroke-width="3.5" stroke-linecap="round">
-      <path d="M145,193 L150,199 L158,187" stroke="#FFFFFF" />
-      <path d="M145,231 L150,237 L158,225" stroke="#FFFFFF" />
-    </g>
-    <g stroke="none" fill="#D7D1C5">
-      <rect x="174" y="188" width="50" height="10" rx="5" />
-      <rect x="174" y="226" width="40" height="10" rx="5" />
-      <rect x="174" y="264" width="46" height="10" rx="5" />
-    </g>
-    <path d="M258,210 H279.12 V196 L306,222 L279.12,248 V234 H258 Z" fill="#E04E17" />
-    <g data-piece="bank-hub" transform="translate(392 302) scale(1.1)" stroke="none">
-      <g>
-        <path d="M-30 -70 Q-70 -60 -84 -14" stroke="#121212" stroke-width="7" fill="none" stroke-linecap="round" />
-        <rect x="-92" y="-18" width="16" height="12" rx="3" fill="#E04E17" />
-        <path d="M-14 -64 Q-30 -30 -40 0" stroke="#121212" stroke-width="7" fill="none" stroke-linecap="round" />
-        <rect x="-48" y="-4" width="16" height="12" rx="3" fill="#E04E17" />
-        <path d="M14 -64 Q30 -30 40 0" stroke="#121212" stroke-width="7" fill="none" stroke-linecap="round" />
-        <rect x="32" y="-4" width="16" height="12" rx="3" fill="#E04E17" />
-        <path d="M30 -70 Q70 -60 84 -14" stroke="#121212" stroke-width="7" fill="none" stroke-linecap="round" />
-        <rect x="76" y="-18" width="16" height="12" rx="3" fill="#E04E17" />
-        <path d="M-50 -76 V-104 A50 50 0 0 1 50 -104 V-76 Q0 -60 -50 -76 Z" fill="#FFFFFF" stroke="#121212" stroke-width="8" stroke-linejoin="round" />
-        <g>
-          <rect x="-36" y="-130" width="72" height="40" rx="16.666666666666668" fill="#121212" />
-          <rect x="-18.36" y="-118.4" width="7.92" height="16.8" rx="3.96" fill="#FFC98A" stroke="none" />
-          <rect x="10.44" y="-118.4" width="7.92" height="16.8" rx="3.96" fill="#FFC98A" stroke="none" />
-        </g>
-      </g>
-    </g>
-    <path d="M500,210 H521.12 V196 L548,222 L521.12,248 V234 H500 Z" fill="#E04E17" />
-    <rect x="560" y="136" width="130" height="170" rx="14" fill="#1D1C1A" />
-    <g stroke="none">
-      <rect x="580" y="174" width="60" height="10" rx="5" fill="#ADA79D" />
-      <rect x="594" y="196" width="72" height="10" rx="5" fill="#ADA79D" />
-      <rect x="594" y="218" width="50" height="10" rx="5" fill="#F1EEE8" />
-      <rect x="594" y="237" width="80" height="16" rx="8" fill="#FF7A45" />
-      <rect x="580" y="262" width="44" height="10" rx="5" fill="#ADA79D" />
-      <rect x="594" y="284" width="64" height="10" rx="5" fill="#ADA79D" />
-    </g>
-    <line x1="653.68" y1="266.64" x2="691.68" y2="308.64" stroke-width="24" stroke-linecap="round" />
-    <line x1="653.68" y1="266.64" x2="691.68" y2="308.64" stroke="#E04E17" stroke-width="15" stroke-linecap="round" />
-    <circle cx="622" cy="240" r="36" fill="#FFFFFF" fill-opacity="0.18" stroke="#E04E17" stroke-width="12" />
-    <circle cx="622" cy="240" r="42" fill="none" />
-    <circle cx="622" cy="240" r="30" fill="none" />
-    <rect x="148" y="118" width="68" height="36" rx="18" fill="#FFFFFF" />
-    <rect x="358" y="134" width="68" height="36" rx="18" fill="#FFFFFF" />
-    <rect x="591" y="118" width="68" height="36" rx="18" fill="#FFFFFF" />
+    <path d="M-20 210L820 210" fill="none" stroke="#121212" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M259 60v-17M315.4 60v-17M371.8 60v-17M428.2 60v-17M484.6 60v-17M541 60v-17M259 360v17M315.4 360v17M371.8 360v17M428.2 360v17M484.6 360v17M541 360v17" fill="none" stroke="#121212" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="225" y="60" width="350" height="300" rx="20" fill="#FFFFFF" stroke="#121212" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="251" cy="86" r="8" fill="#121212" stroke="none" />
+    <path d="M94 39V145M94 275V381" fill="none" stroke="#121212" stroke-width="38" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M706 39V145M706 275V381" fill="none" stroke="#121212" stroke-width="38" stroke-linecap="round" stroke-linejoin="round" />
     <g data-piece="signature">
-      <g data-piece="mira" transform="translate(718.5 396) scale(0.25)" stroke="none">
-        <g>
-          <path d="M-16 -44 L-34 0 M16 -44 L34 0" stroke="#121212" stroke-width="8" stroke-linecap="round" />
-          <rect x="-44" y="-6" width="20" height="7" rx="3.5" fill="#121212" />
-          <rect x="24" y="-6" width="20" height="7" rx="3.5" fill="#121212" />
-          <g transform="translate(0,-90) rotate(-40)">
-            <rect x="-74" y="-3.5" width="74" height="7" rx="3.5" fill="#121212" />
-            <circle cx="-74" cy="0" r="8" fill="#121212" />
-            <path d="M14 -7 L96 0 L14 7 Z" fill="#E04E17" />
-          </g>
-          <circle cx="0" cy="-90" r="50" fill="#FFFFFF" stroke="#121212" stroke-width="8" stroke-linejoin="round" />
-          <g>
-            <rect x="-30" y="-104" width="60" height="32" rx="13.333333333333334" fill="#121212" />
-            <rect x="-15.3" y="-94.72" width="6.6" height="13.44" rx="3.3" fill="#FFC98A" />
-            <rect x="8.7" y="-94.72" width="6.6" height="13.44" rx="3.3" fill="#FFC98A" />
-          </g>
-          <path d="M-28 -137 Q0 -146 28 -137 Q11.200000000000001 -132 0 -114 Q-11.200000000000001 -132 -28 -137 Z" fill="#E04E17" stroke="#121212" stroke-width="5" stroke-linejoin="round" />
-        </g>
-      </g>
-      <g transform="translate(752 362.13) scale(0.75)">
-        <rect x="5" y="3" width="5.5" height="26" rx="2.75" fill="#121212" />
-        <circle cx="17.5" cy="20.5" r="7.3" fill="none" stroke="#121212" stroke-width="4.6" />
-        <circle cx="27.5" cy="9" r="2.8" fill="#E04E17" />
+      <g transform="translate(752 372) scale(0.75)" stroke="none">
+        <path d="M5.5 8.556 V20.8 A9.9 9.9 0 1 0 10.5 12.198 V8.556 A4.85 4.85 0 0 1 5.5 8.556 Z M10.5 20.8 A4.9 4.9 0 1 1 20.3 20.8 A4.9 4.9 0 1 1 10.5 20.8 Z" fill="#121212" fill-rule="evenodd" />
+        <circle cx="8" cy="4.4" r="3.35" fill="#121212" />
       </g>
     </g>
   </g>
   <g font-size="19" font-weight="700" fill="#121212" text-anchor="middle">
-    <text x="182" y="143">You</text>
-    <text x="392" y="159">AI</text>
-    <text x="625" y="143">You</text>
+    <text x="400" y="256.15" font-family="'IBM Plex Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="130" font-weight="700" fill="#121212" stroke="none" text-anchor="middle">AI</text>
   </g>
 </svg></g>
 </svg>

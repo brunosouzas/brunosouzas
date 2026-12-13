@@ -1,9 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img" aria-labelledby="pfa-t pfa-d" font-family="'Source Sans 3', 'Helvetica Neue', Helvetica, Arial, sans-serif">
   <title id="pfa-t">Cover: From a one-line request to a living spec: spec-driven development in practice</title>
-  <desc id="pfa-d">Illustration. On the left, a small slip with a single line, labelled request. In the middle, a tall spec sheet, labelled spec: every row starts with a question mark and ends with a green tick, the open questions written down and answered, and a green GO stamp sits on its corner. On the right, a dark code block, labelled code, that the arrow only reaches after the stamp.</desc>
+  <desc id="pfa-d">Illustration. A thick line goes through a sheet with three questions, each answered with a check mark, then through an open door, and only then reaches a dark screen with code.</desc>
   <defs><clipPath id="pfa-c"><rect width="800" height="420" rx="24"/></clipPath></defs>
-  <g clip-path="url(#pfa-c)"><svg x="0" y="0" width="800" height="420" viewBox="0 0 800 420"><style>@font-face{font-family:'Source Sans 3';font-weight:550 799;font-style:normal;src:url(data:font/ttf;base64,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) format('truetype')}
-@font-face{font-family:'Source Sans 3';font-weight:800 900;font-style:normal;src:url(data:font/ttf;base64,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) format('truetype')}</style>
+  <g clip-path="url(#pfa-c)"><svg x="0" y="0" width="800" height="420" viewBox="0 0 800 420"><style>@font-face{font-family:'IBM Plex Sans';font-weight:550 900;font-style:normal;src:url(data:font/ttf;base64,AAEAAAANAIAAAwBQR1BPU0R0THUAAAD8AAAAHkdTVUKTDYICAAABgAAAADRPUy8yaomKxAAAAiAAAABgY21hcAAMAJIAAAG0AAAANGdhc3AAGAAjAAAA7AAAABBnbHlmFObvkAAAAoAAAAB6aGVhZDQjI+gAAAHoAAAANmhoZWELQQZRAAABXAAAACRobXR4A8wALgAAAOQAAAAIbG9jYQA9AAAAAADcAAAABm1heHAAEwC8AAABHAAAACBuYW1lGRgz9QAAAvwAAAFqcG9zdP/BAGQAAAE8AAAAIAAAAAAAPQAAAdgAIAH0AA4AAQADAAgACgAQAAf//wAPAAEAAAAKABwAHAABREZMVAAIAAQAAAAA//8AAAAAAAAAAQAAAAIAVAAHAGYABQABAAAAAAAAAAAAAAAAAAQAAQADAAAAAAAA/74AZAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAQB/u0AAAiU/s3+zQhwAAEAAAAAAAAAAAAAAAAAAAACAAEAAAAKADIAMgAEREZMVAAeY3lybAAaZ3JlawAabGF0bgAaAAAAAAAEAAAAAP//AAAAAAAAAAIAAAADAAAAFAADAAEAAAAUAAQAIAAAAAQABAABAAAAP///AAAAP////8IAAQAAAAAAAQAAAAMBiUixK2hfDzz1AAkD6AAAAADm4v0VAAAAAObi4Pn+zf7tCHAEfgABAAkAAgAAAAAAAAAEAm4CvAAFAAACigJYAAAASwKKAlgAAAFeAGQBOwgBAgsIAwUCAwACAwAAAAEAAAAAAAAAAAAAAABJQk0gASAAPwA/Awz/JAEsBAEBEyAAAZ8AAAAAAg0CugAAACAAAgACAA7/9AHZAsYAHAAqAAA3NT4BPQE0JiMiBgcnPgMzMh4CFRQOAgcVByImPQE0NjMyFh0BFAaeT08tJCczCXoJIjdNMzRWPiEcMEAjRDApKTAwKSnpmQMvOA4mKDAlMx45LRweNkwuKkQzIAZI9SwgGCAsLCAYICwAAAAAAAAHAFoAAwABBAkAAABaALYAAwABBAkAAQAaAJwAAwABBAkAAgAIAJQAAwABBAkAAwA2AF4AAwABBAkABAAkADoAAwABBAkABQAaACAAAwABBAkABgAgAAAASQBCAE0AUABsAGUAeABTAGEAbgBzAC0AQgBvAGwAZABWAGUAcgBzAGkAbwBuACAAMwAuADAAMAA2AEkAQgBNACAAUABsAGUAeAAgAFMAYQBuAHMAIABCAG8AbABkADMALgAwADAANgA7AEkAQgBNACAAOwBJAEIATQBQAGwAZQB4AFMAYQBuAHMALQBCAG8AbABkAEIAbwBsAGQASQBCAE0AIABQAGwAZQB4ACAAUwBhAG4AcwBDAG8AcAB5AHIAaQBnAGgAdAAgADIAMAAxADgAIABJAEIATQAgAEMAbwByAHAALgAgAEEAbABsACAAcgBpAGcAaAB0AHMAIAByAGUAcwBlAHIAdgBlAGQALgAA) format('truetype')}</style>
   <defs>
     <clipPath id="sdd-frame">
       <rect width="800" height="420" />
@@ -11,101 +10,32 @@
   </defs>
   <rect width="800" height="420" fill="#B5D5F2" />
   <g clip-path="url(#sdd-frame)">
-    <g fill="none" stroke="#94BBDE" stroke-width="2">
-      <circle cx="395" cy="210" r="90" />
-      <circle cx="395" cy="210" r="118" />
-      <circle cx="395" cy="210" r="146" />
-      <circle cx="395" cy="210" r="174" />
-      <circle cx="395" cy="210" r="202" />
-      <circle cx="395" cy="210" r="230" />
-      <circle cx="395" cy="210" r="258" />
-      <circle cx="395" cy="210" r="286" />
-      <circle cx="395" cy="210" r="314" />
-      <circle cx="395" cy="210" r="342" />
-      <circle cx="395" cy="210" r="370" />
-      <circle cx="395" cy="210" r="398" />
-      <circle cx="395" cy="210" r="426" />
-      <circle cx="395" cy="210" r="454" />
-    </g>
+    <g fill="none" stroke="#94BBDE" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   </g>
   <g stroke="#121212" stroke-width="4" stroke-linejoin="round">
-    <path d="M110,190 Q110,178 122,178 H222 Q234,178 234,190 V228 Q234,240 222,240 H154 L130,260 L134,240 H122 Q110,240 110,228 Z" fill="#FFFFFF" />
-    <rect x="132" y="209" width="80" height="13" rx="6.5" fill="#D7D1C5" stroke="none" />
-    <path d="M246,198 H266.24 V184 L292,210 L266.24,236 V222 H246 Z" fill="#E04E17" />
-    <rect x="304" y="110" width="186" height="190" rx="14" fill="#FFFFFF" />
-    <g stroke-width="3">
-      <circle cx="334" cy="157" r="13" fill="#FFFFFF" />
-      <rect x="450" y="146" width="22" height="22" rx="5" fill="#3DDC84" />
-      <circle cx="334" cy="189" r="13" fill="#FFFFFF" />
-      <rect x="450" y="178" width="22" height="22" rx="5" fill="#3DDC84" />
-      <circle cx="334" cy="221" r="13" fill="#FFFFFF" />
-      <rect x="450" y="210" width="22" height="22" rx="5" fill="#3DDC84" />
-      <circle cx="334" cy="253" r="13" fill="#FFFFFF" />
-      <rect x="450" y="242" width="22" height="22" rx="5" fill="#3DDC84" />
+    <path d="M-20 210L820 210" fill="none" stroke="#121212" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M536 49V149M536 271V371" fill="none" stroke="#121212" stroke-width="38" stroke-linecap="round" stroke-linejoin="round" />
+    <g>
+      <rect x="70" y="55" width="356" height="310" rx="22" fill="#FFFFFF" stroke-width="10" />
+      <text x="122" y="148" font-size="64" font-weight="700" font-family="IBM Plex Sans" text-anchor="middle" fill="#121212" stroke="none">?</text>
+      <path d="M180 125h108" fill="none" stroke="#D7D1C5" stroke-width="16" stroke-linecap="round" />
+      <path d="M334 125l18 18l34 -38" fill="none" stroke-width="12" stroke-linecap="round" />
+      <text x="122" y="233" font-size="64" font-weight="700" font-family="IBM Plex Sans" text-anchor="middle" fill="#121212" stroke="none">?</text>
+      <path d="M180 210h108" fill="none" stroke="#D7D1C5" stroke-width="16" stroke-linecap="round" />
+      <path d="M334 210l18 18l34 -38" fill="none" stroke-width="12" stroke-linecap="round" />
+      <text x="122" y="318" font-size="64" font-weight="700" font-family="IBM Plex Sans" text-anchor="middle" fill="#121212" stroke="none">?</text>
+      <path d="M180 295h108" fill="none" stroke="#D7D1C5" stroke-width="16" stroke-linecap="round" />
+      <path d="M334 295l18 18l34 -38" fill="none" stroke-width="12" stroke-linecap="round" />
+      <rect x="626" y="120" width="240" height="180" rx="22" fill="#1D1C1A" stroke-width="10" />
+      <path d="M668 172h84M668 210h50M668 248h70" fill="none" stroke="#ADA79D" stroke-width="16" stroke-linecap="round" />
     </g>
-    <g fill="none" stroke-width="3.5" stroke-linecap="round">
-      <path d="M455,157 L460,163 L468,151" stroke="#121212" />
-      <path d="M455,189 L460,195 L468,183" stroke="#121212" />
-      <path d="M455,221 L460,227 L468,215" stroke="#121212" />
-      <path d="M455,253 L460,259 L468,247" stroke="#121212" />
-    </g>
-    <g stroke="none" fill="#D7D1C5">
-      <rect x="356" y="152" width="76" height="10" rx="5" />
-      <rect x="356" y="184" width="60" height="10" rx="5" />
-      <rect x="356" y="216" width="70" height="10" rx="5" />
-      <rect x="356" y="248" width="54" height="10" rx="5" />
-    </g>
-    <g transform="rotate(-12 494 300)">
-      <circle cx="494" cy="300" r="30" fill="#3DDC84" />
-      <circle cx="494" cy="300" r="20" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="6 5" />
-    </g>
-    <path d="M512,198 H532.24 V184 L558,210 L532.24,236 V222 H512 Z" fill="#E04E17" />
-    <rect x="570" y="150" width="118" height="128" rx="14" fill="#1D1C1A" />
-    <g stroke="none">
-      <rect x="590" y="184" width="54" height="10" rx="5" fill="#ADA79D" />
-      <rect x="602" y="204" width="66" height="10" rx="5" fill="#ADA79D" />
-      <rect x="602" y="224" width="46" height="10" rx="5" fill="#F1EEE8" />
-      <rect x="590" y="244" width="40" height="10" rx="5" fill="#ADA79D" />
-    </g>
-    <rect x="118" y="160" width="108" height="36" rx="18" fill="#FFFFFF" />
-    <rect x="359" y="92" width="76" height="36" rx="18" fill="#FFFFFF" />
-    <rect x="591" y="132" width="76" height="36" rx="18" fill="#FFFFFF" />
     <g data-piece="signature">
-      <g data-piece="mira" transform="translate(718.5 396) scale(0.25)" stroke="none">
-        <g>
-          <path d="M-16 -44 L-34 0 M16 -44 L34 0" stroke="#121212" stroke-width="8" stroke-linecap="round" />
-          <rect x="-44" y="-6" width="20" height="7" rx="3.5" fill="#121212" />
-          <rect x="24" y="-6" width="20" height="7" rx="3.5" fill="#121212" />
-          <g transform="translate(0,-90) rotate(-40)">
-            <rect x="-74" y="-3.5" width="74" height="7" rx="3.5" fill="#121212" />
-            <circle cx="-74" cy="0" r="8" fill="#121212" />
-            <path d="M14 -7 L96 0 L14 7 Z" fill="#E04E17" />
-          </g>
-          <circle cx="0" cy="-90" r="50" fill="#FFFFFF" stroke="#121212" stroke-width="8" stroke-linejoin="round" />
-          <g>
-            <rect x="-30" y="-104" width="60" height="32" rx="13.333333333333334" fill="#121212" />
-            <rect x="-15.3" y="-94.72" width="6.6" height="13.44" rx="3.3" fill="#FFC98A" />
-            <rect x="8.7" y="-94.72" width="6.6" height="13.44" rx="3.3" fill="#FFC98A" />
-          </g>
-          <path d="M-28 -137 Q0 -146 28 -137 Q11.200000000000001 -132 0 -114 Q-11.200000000000001 -132 -28 -137 Z" fill="#E04E17" stroke="#121212" stroke-width="5" stroke-linejoin="round" />
-        </g>
-      </g>
-      <g transform="translate(752 362.13) scale(0.75)">
-        <rect x="5" y="3" width="5.5" height="26" rx="2.75" fill="#121212" />
-        <circle cx="17.5" cy="20.5" r="7.3" fill="none" stroke="#121212" stroke-width="4.6" />
-        <circle cx="27.5" cy="9" r="2.8" fill="#E04E17" />
+      <g transform="translate(752 372) scale(0.75)" stroke="none">
+        <path d="M5.5 8.556 V20.8 A9.9 9.9 0 1 0 10.5 12.198 V8.556 A4.85 4.85 0 0 1 5.5 8.556 Z M10.5 20.8 A4.9 4.9 0 1 1 20.3 20.8 A4.9 4.9 0 1 1 10.5 20.8 Z" fill="#121212" fill-rule="evenodd" />
+        <circle cx="8" cy="4.4" r="3.35" fill="#121212" />
       </g>
     </g>
   </g>
-  <g font-size="19" font-weight="700" fill="#121212" text-anchor="middle">
-    <text x="334" y="164" font-size="19" font-weight="900">?</text>
-    <text x="334" y="196" font-size="19" font-weight="900">?</text>
-    <text x="334" y="228" font-size="19" font-weight="900">?</text>
-    <text x="334" y="260" font-size="19" font-weight="900">?</text>
-    <text x="494" y="310" font-size="27" font-weight="900" transform="rotate(-12 494 300)">GO</text>
-    <text x="172" y="185">request</text>
-    <text x="397" y="117">spec</text>
-    <text x="629" y="157">code</text>
-  </g>
+  <g font-size="19" font-weight="700" fill="#121212" text-anchor="middle" />
 </svg></g>
 </svg>
