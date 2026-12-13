@@ -1,4 +1,4 @@
-<picture><img src="assets/header.svg" width="100%" alt="Bruno Souza, brunosouzas.com: &quot;Code that runs for the problem you have.&quot; Integration, delivery, AI engineering and personal tools."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/design-system/header-dark.svg"><img src="assets/design-system/header.svg" width="100%" alt="Bruno Souza, brunosouzas.com: &quot;Code that runs for the problem you have.&quot;"></picture>
 
 ### Latest articles
 
@@ -6,13 +6,19 @@
 <p><a href="https://brunosouzas.com/blog/integration-patterns-in-mulesoft/"><img align="left" width="200" src="assets/articles/integration-patterns-in-mulesoft.svg" alt="Cover: Integration patterns in Mule: you already use them, you just don&#x27;t know their names"></a><a href="https://brunosouzas.com/blog/integration-patterns-in-mulesoft/"><b>Integration patterns in Mule: you already use them, you just don&#x27;t know their names</b></a><br><sub>15 Oct, 2026</sub><br>Scatter-Gather, Choice, For Each and the Anypoint MQ dead letter queue come from the book Enterprise Integration Patterns. Knowing the name of the pattern shows the problem the component solves, what it costs and when you can do without it.<br clear="left"></p>
 <hr>
 <p><a href="https://brunosouzas.com/blog/write-in-obsidian-publish-on-your-site/"><img align="left" width="200" src="assets/articles/write-in-obsidian-publish-on-your-site.svg" alt="Cover: Write in Obsidian, Publish on Your Own Site"></a><a href="https://brunosouzas.com/blog/write-in-obsidian-publish-on-your-site/"><b>Write in Obsidian, Publish on Your Own Site</b></a><br><sub>15 Oct, 2026</sub><br>A folder in your vault becomes the blog. The note&#x27;s name becomes the address, the top of the note becomes the page, and the site refuses anything that is wrong. Free, with a ready-made Astro template.<br clear="left"></p>
-<hr>
-<p><a href="https://brunosouzas.com/blog/spec-driven-development-in-practice/"><img align="left" width="200" src="assets/articles/spec-driven-development-in-practice.svg" alt="Cover: From a one-line request to a living spec: spec-driven development in practice"></a><a href="https://brunosouzas.com/blog/spec-driven-development-in-practice/"><b>From a one-line request to a living spec: spec-driven development in practice</b></a><br><sub>10 Oct, 2026</sub><br>A short request, a Mule 4 API and OpenSpec show how a spec reviewed before any code reveals what the request forgot and catches a breaking change.<br clear="left"></p>
-<hr>
-<p><a href="https://brunosouzas.com/blog/ai-writes-code/"><img align="left" width="200" src="assets/articles/ai-writes-code.svg" alt="Cover: What Remains for Software Developers When AI Writes Code?"></a><a href="https://brunosouzas.com/blog/ai-writes-code/"><b>What Remains for Software Developers When AI Writes Code?</b></a><br><sub>30 Sep, 2026</sub><br>What the research says about AI and software development, and why I think fundamentals and review are still the job.<br clear="left"></p>
 <!-- articles:end -->
 
-<a href="https://brunosouzas.com/blog/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-articles-dark.svg"><img src="assets/link-articles.svg" height="44" alt="All articles"></picture></a>
+### Open source
+
+<p><a href="https://github.com/brunosouzas/stackledger"><img align="left" width="200" src="assets/projects/stackledger.svg" alt="Cover: stackledger"></a><a href="https://github.com/brunosouzas/stackledger"><b>stackledger</b></a><br>Know which software you use, who owns it and when licenses renew, with a YAML catalog and a metro map.<br clear="left"></p>
+<hr>
+<p><a href="https://github.com/brunosouzas/signwright"><img align="left" width="200" src="assets/projects/signwright.svg" alt="Cover: signwright"></a><a href="https://github.com/brunosouzas/signwright"><b>signwright</b></a><br>Design tokens, SVG pieces and animated scenes in code that give brunosouzas.com the same visual identity in articles, videos and slides.<br clear="left"></p>
+
+### tenavu
+
+<a href="https://github.com/tenavu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tenavu/.github/main/brand/svg/banner-dark.svg"><img src="https://raw.githubusercontent.com/tenavu/.github/main/brand/svg/banner-light.svg" width="100%" alt="tenavu: open-source building blocks for Mule 4"></picture></a>
+
+Structured logs, errors and audit for Mule 4 that follow one contract, Claude Code plugins and local developer tools. [tenavu.com](https://tenavu.com)
 
 ### Find me
 
