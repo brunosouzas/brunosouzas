@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img" aria-labelledby="pfa-t pfa-d" font-family="&#x27;IBM Plex Sans&#x27;, &#x27;Helvetica Neue&#x27;, Helvetica, Arial, sans-serif">
+  <title id="pfa-t">Cover: signwright</title>
+  <desc id="pfa-d">Illustration. A chip in the middle of the image with a symbol engraved on it: a square, a triangle, a line and a circle. Thin lines run from its pins to the edges.</desc>
+  <defs><clipPath id="pfa-c"><rect width="800" height="420" rx="24"/></clipPath></defs>
+  <g clip-path="url(#pfa-c)"><svg x="0" y="0" width="800" height="420" viewBox="0 0 800 420"><defs>
+    <clipPath id="bds-frame">
+      <rect width="800" height="420" />
+    </clipPath>
+  </defs>
+  <rect width="800" height="420" fill="#F6F3EC" />
+  <g clip-path="url(#bds-frame)">
+    <g fill="none" stroke="#D8D6D0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M309 71 L309 65 L267 23 L267 -50" />
+      <path d="M309 349 L309 355 L267 397 L267 470" />
+      <path d="M354.5 71 L354.5 56 L312.5 14 L312.5 -50" />
+      <path d="M354.5 349 L354.5 364 L312.5 406 L312.5 470" />
+      <path d="M400 71 L400 -20" />
+      <path d="M400 349 L400 440" />
+      <path d="M445.5 71 L445.5 56 L487.5 14 L487.5 -50" />
+      <path d="M445.5 349 L445.5 364 L487.5 406 L487.5 470" />
+      <path d="M491 71 L491 65 L533 23 L533 -50" />
+      <path d="M491 349 L491 355 L533 397 L533 470" />
+      <path d="M253 127 L213 127 L175 89 L-20 89" />
+      <path d="M547 127 L587 127 L625 89 L820 89" />
+      <path d="M253 182.33 L169 182.33 L131 144.33 L70 144.33" />
+      <path d="M547 182.33 L631 182.33 L669 144.33 L730 144.33" />
+      <path d="M253 237.67 L169 237.67 L131 275.67 L70 275.67" />
+      <path d="M547 237.67 L631 237.67 L669 275.67 L730 275.67" />
+      <path d="M253 293 L213 293 L175 331 L-20 331" />
+      <path d="M547 293 L587 293 L625 331 L820 331" />
+      <circle cx="70" cy="144.33" r="8" fill="#F6F3EC" />
+      <circle cx="730" cy="144.33" r="8" fill="#F6F3EC" />
+      <circle cx="70" cy="275.67" r="8" fill="#F6F3EC" />
+      <circle cx="730" cy="275.67" r="8" fill="#F6F3EC" />
+    </g>
+  </g>
+  <g stroke="#121212" stroke-width="4" stroke-linejoin="round">
+    <path d="M309 93v-17M354.5 93v-17M400 93v-17M445.5 93v-17M491 93v-17M525 127h17M525 182.33h17M525 237.67h17M525 293h17M309 327v17M354.5 327v17M400 327v17M445.5 327v17M491 327v17M275 127h-17M275 182.33h-17M275 237.67h-17M275 293h-17" fill="none" stroke="#121212" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="275" y="93" width="250" height="234" rx="20" fill="#FFFFFF" stroke="#121212" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="301" cy="119" r="8" fill="#121212" stroke="none" />
+    <g transform="translate(400 210) scale(1)" stroke="#121212" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-70 -66H-14V-10H-70ZM44 -68L78 -10H10ZM-70 66L-14 12" fill="none" />
+      <circle cx="44" cy="40" r="29" fill="none" />
+    </g>
+    <g data-piece="signature">
+      <g transform="translate(752 372) scale(0.75)" stroke="none">
+        <path d="M5.5 8.556 V20.8 A9.9 9.9 0 1 0 10.5 12.198 V8.556 A4.85 4.85 0 0 1 5.5 8.556 Z M10.5 20.8 A4.9 4.9 0 1 1 20.3 20.8 A4.9 4.9 0 1 1 10.5 20.8 Z" fill="#121212" fill-rule="evenodd" />
+        <circle cx="8" cy="4.4" r="3.35" fill="#121212" />
+      </g>
+    </g>
+  </g>
+  <g font-size="19" font-weight="700" fill="#121212" text-anchor="middle" />
+</svg></g>
+</svg>

@@ -67,12 +67,15 @@ class ParseFeed(unittest.TestCase):
         self.assertEqual(first.slug, "write-in-obsidian")
 
     def test_decodes_entities_and_drops_leading_zero(self):
-        articles = ua.parse_feed(FEED)
+        articles = ua.parse_feed(FEED, limit=3)
         self.assertEqual(articles[1].title, "When AI Writes the Code, the Engineer's Work Moves")
         self.assertEqual(articles[2].date, "4 Sep, 2026")
 
     def test_keeps_feed_order_up_to_limit(self):
         self.assertEqual([a.slug for a in ua.parse_feed(FEED, limit=2)], ["write-in-obsidian", "where-the-work-moves"])
+
+    def test_the_profile_lists_two_articles(self):
+        self.assertEqual(len(ua.parse_feed(FEED)), 2)
 
     def test_collapses_whitespace_in_titles(self):
         self.assertEqual(ua.parse_feed(feed(item("Real\n\n  title", "https://brunosouzas.com/blog/t/")))[0].title, "Real title")

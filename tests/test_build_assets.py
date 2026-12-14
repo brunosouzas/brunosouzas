@@ -12,12 +12,13 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
 import build_assets as ba  # noqa: E402
 
-COVER = (ba.SOURCE / "og-en.svg").read_text(encoding="utf-8")  # any site illustration, with an embedded font
-FONT_FACE = "@font-face{font-family:'Source Sans 3';font-weight:550 799;src:url(data:font/ttf;base64,AAEAAA==) format('truetype')}"
+COVER = (ba.SOURCE / "stackledger-card.svg").read_text(encoding="utf-8")  # any cover of the site
+FONT_FACE = "@font-face{font-family:'IBM Plex Sans';font-weight:550 799;src:url(data:font/ttf;base64,AAEAAA==) format('truetype')}"
 SVG = "{http://www.w3.org/2000/svg}"
-ARTICLES = ba.OUTPUT / "articles"
-DESIGN_SYSTEM = ba.OUTPUT / "design-system"  # the design system's link icons, copied as its cover command writes them
+ARTICLES = ba.ROOT / "assets" / "articles"
+DESIGN_SYSTEM = ba.ROOT / "assets" / "design-system"  # the header and the link icons, as the design system's cover command writes them
 README = (ba.ROOT / "README.md").read_text(encoding="utf-8")
+SLOGAN = ["Code that runs", "for the problem", "you have."]
 FIND_ME = README[README.index("### Find me"):]
 FIND_ME = FIND_ME[: (FIND_ME.find("\n#", 1) + 1) or None]  # up to the next heading, if one is ever added
 # The Find me row, in order: where each icon links, its file stem in assets/design-system/ and its accessible name.
@@ -26,22 +27,23 @@ FIND_ME_LINKS = [
     ("https://www.linkedin.com/in/brunosouzas", "link-linkedin", "LinkedIn"),
     ("mailto:brunosouzas@gmail.com", "link-email", "Email"),
 ]
-# SHA-256 of each file in assets/design-system/ as @brunosouzas/signwright@0.20.0's cover command writes it
+# SHA-256 of each file in assets/design-system/ as @brunosouzas/signwright@0.26.0's cover command writes it
 # (the refresh command in AGENTS.md). CI never rebuilds these files, so this pin is what proves they are the
 # package's output, unedited. A refresh to a new pinned version updates these hashes in the same change.
 DESIGN_SYSTEM_SHA256 = {
-    "link-brunosouzas.svg": "40191a89857e9022e0fd4c381b9d8562179cb1416eba585254915f4c9dbe2ada",
-    "link-brunosouzas-dark.svg": "c0bb2c7bc655c3ba4441e9b9545c014e0df434f25b1d878d1242a555190e4b2e",
-    "link-linkedin.svg": "f4fce7e65c5cdf3d19cc930f9851169d590c6256c42bf4558bd2cb96697ceef9",
-    "link-linkedin-dark.svg": "5b2716ea7fa79df50cdcbc351e5918ecd656a80e5a617df1818039a64772e236",
-    "link-email.svg": "d4d5d1f5e45adbdf272cc2270cdc19f9b8506b58ac30484e2fec0a829fcdfd9a",
-    "link-email-dark.svg": "997f00f566294771499716bc5b714675b6ccd2f1cbf2aee76a89a5bf901d5426",
+    "header.svg": "9e933219fee421c31f9c584741bd09de93f38dc72cf6e354c1243f59569fd51c",
+    "header-dark.svg": "e8b2067ee51368696a0dce50e1b9444c740ac5eeafd804b7416a7ead0352a787",
+    "link-brunosouzas.svg": "f0b68b182f9eaaca08a9d5825c187080fd180ec35684b57f4e832d39b5c00677",
+    "link-brunosouzas-dark.svg": "9ca2c90bbc788e654ebd2cc1157b953e64e7c809011b694d028b208f36710eae",
+    "link-linkedin.svg": "0843962c66526ba98b8f837cda4b0232a78816e18a2ed4ce10749970168b83b0",
+    "link-linkedin-dark.svg": "005c35575003816ac60eb9798025051c948ad27245e27e0a6aa3c55ce20a2639",
+    "link-email.svg": "a2a9819f923e6f1719c302f0020feced989df405b4aedd28791ce01d1101b596",
+    "link-email-dark.svg": "6c14cb2dddd3d04c88dcab003eda7596050828f0be08d3499deea1477ca5b528",
 }
-# The brand symbol's own shapes in the `brunosouzas` link icon: the b's stem and bowl, and the moon in the accent.
-# The `website` globe has none of them.
-B_SYMBOL = ('<rect x="5" y="3" width="5.5" height="26" rx="2.75" fill="#121212"/>',
-            '<circle cx="17.5" cy="20.5" r="7.3" fill="none" stroke="#121212" stroke-width="4.6"/>',
-            '<circle cx="27.5" cy="9" r="2.8" fill="#E04E17"/>')
+# The brand symbol's own shapes in the `brunosouzas` link icon: the b, whose stem and bowl are one path, and the moon
+# at the end of its line, both in ink. The `website` globe has neither.
+B_SYMBOL = ('d="M5.5 8.556 V20.8 A9.9 9.9 0 1 0 10.5 12.198 V8.556 A4.85 4.85 0 0 1 5.5 8.556 Z',
+            '<circle cx="8" cy="4.4" r="3.35" fill="#121212"/>')
 
 
 def files_in(folder: Path) -> set[str]:
@@ -119,7 +121,7 @@ class Problems(unittest.TestCase):
         self.assertEqual(ba.problems("<svg><s:script>x()</s:script></svg>"), ["not well-formed XML"])
 
     def test_accepts_fonts_embedded_as_the_design_system_writes_them(self):
-        # The site's v2 covers carry a per-image subset of Source Sans 3 (design system ADR 0008).
+        # The site's covers carry a per-image subset of IBM Plex (design system ADR 0008).
         self.assertEqual(ba.problems(f'<svg><style>{FONT_FACE}</style><rect clip-path="url(#c)"/></svg>'), [])
 
 
@@ -141,25 +143,33 @@ class GeneratedSvgs(unittest.TestCase):
         referenced = set(re.findall(r'(?:src|srcset)="assets/articles/([^"]+\.svg)"', README))
         self.assertEqual({p.name for p in ARTICLES.glob("*.svg")}, referenced)
 
-    def test_assets_top_level_is_exactly_what_the_script_draws(self):
-        self.assertEqual({p.name for p in ba.OUTPUT.glob("*.svg")}, set(ba.generated()))
-
-    def test_script_draws_the_header_and_the_all_articles_button_only(self):
-        self.assertEqual(set(ba.generated()), {"header.svg", "link-articles.svg", "link-articles-dark.svg"})
+    def test_projects_are_exactly_what_the_script_draws_and_the_readme_shows(self):
+        shown = re.findall(r'src="assets/projects/([^"]+\.svg)"', README)
+        self.assertEqual(shown, ["stackledger.svg", "signwright.svg"])
+        self.assertEqual(files_in(ba.PROJECTS), set(shown))
+        self.assertEqual(set(ba.generated()), set(shown))
 
     def test_site_copies_are_only_what_the_script_reads(self):
-        self.assertEqual(files_in(ba.SOURCE), {ba.HEADER_SOURCE})
+        self.assertEqual(files_in(ba.SOURCE), {name.replace(".svg", "-card.svg") for name in ba.generated()})
+
+    def test_assets_hold_no_loose_file(self):
+        self.assertEqual(files_in(ba.ROOT / "assets"), {"articles", "design-system", "projects", "site"})
+
+    def test_header_has_a_drawing_per_theme_and_is_not_a_link(self):
+        self.assertTrue(README.startswith(
+            '<picture><source media="(prefers-color-scheme: dark)" srcset="assets/design-system/header-dark.svg">'
+            '<img src="assets/design-system/header.svg"'
+        ))
+        for name in ("header.svg", "header-dark.svg"):
+            with self.subTest(name):
+                root = ET.parse(DESIGN_SYSTEM / name).getroot()
+                self.assertEqual(root.get("viewBox"), "0 0 1200 420")
+                self.assertEqual([t.text for t in root.iter(f"{SVG}text")], SLOGAN)
 
     def test_header_alt_carries_the_name_and_the_slogan(self):
-        alt = re.search(r'<img src="assets/header\.svg"[^>]* alt="([^"]+)"', README)
+        alt = re.search(r'<img src="assets/design-system/header\.svg"[^>]* alt="([^"]+)"', README)
         assert alt is not None
-        self.assertTrue(html.unescape(alt.group(1)).startswith(
-            'Bruno Souza, brunosouzas.com: "Code that runs for the problem you have."'
-        ))
-
-    def test_header_is_not_a_link(self):
-        self.assertRegex(README, r'<picture><img src="assets/header\.svg"')
-        self.assertNotRegex(README, r'<a [^>]*>\s*(<picture>)?\s*<img src="assets/header\.svg"')
+        self.assertEqual(html.unescape(alt.group(1)), f'Bruno Souza, brunosouzas.com: "{" ".join(SLOGAN)}"')
 
     def test_parse_as_xml(self):
         for name, svg in self.files.items():
@@ -189,44 +199,36 @@ class GeneratedSvgs(unittest.TestCase):
         title, desc = root.find(f"{SVG}title"), root.find(f"{SVG}desc")
         assert title is not None and desc is not None and desc.text
         self.assertEqual(title.text, "Cover: Spec-driven development in practice")
-        self.assertTrue(desc.text.startswith("The slogan"))  # the cover's own description
+        self.assertTrue(desc.text.startswith("Illustration."))  # the cover's own description
         clip = root.find(f"{SVG}defs/{SVG}clipPath/{SVG}rect")
         assert clip is not None
         self.assertEqual(clip.get("rx"), str(ba.THUMB_RADIUS))
         self.assertEqual(len(list(root.iter(f"{SVG}svg"))), 2)  # the frame and the nested cover
 
-    def test_header_is_the_site_share_image(self):
-        root = ET.fromstring(ba.header())
-        image = ET.parse(ba.SOURCE / ba.HEADER_SOURCE).getroot()
-        self.assertEqual(ba.HEADER_SOURCE, "og-en.svg")
-        self.assertEqual((root.get("width"), root.get("height"), root.get("viewBox")), ("1200", "630", "0 0 1200 630"))
-        self.assertEqual(root.find(f"{SVG}desc").text, image.find(f"{SVG}desc").text)
-        self.assertEqual(root.get("font-family"), image.get("font-family"))
-        self.assertEqual(len(list(root.iter())), len(list(image.iter())))  # same drawing, same title and desc
-        self.assertEqual(root.find(f"{SVG}style").text, image.find(f"{SVG}style").text)  # the embedded slogan face
-        self.assertEqual([t.text for t in root.iter(f"{SVG}text")], ["Code that runs", "for the problem", "you have."])
-        self.assertEqual(ba.problems(ba.header()), [])
-
-    def test_buttons_draw_their_words_as_outlines(self):
-        for name, svg in ba.generated().items():
-            if name.startswith("link-"):
-                with self.subTest(name):
-                    root = ET.fromstring(svg)
-                    self.assertIsNone(root.find(f".//{SVG}text"))
-                    self.assertIsNone(root.get("font-family"))  # nothing left to inherit it
-                    self.assertEqual(root.get("height"), str(ba.LINK_H))
-                    self.assertNotIn("<style", svg)
-
-    def test_buttons_use_the_v2_palette_only(self):
-        old = ("#0A1033", "#14215A", "#1C2D74", "#FFD25A", "#3DDC84", "#4C5CB8")
-        for name, svg in ba.generated().items():
-            with self.subTest(name):
-                self.assertFalse([c for c in old if c.lower() in svg.lower()])
-
     def test_match_the_committed_files(self):
         for name, svg in ba.generated().items():
             with self.subTest(name):
-                self.assertEqual((ba.OUTPUT / name).read_text(encoding="utf-8"), svg)
+                self.assertEqual((ba.PROJECTS / name).read_text(encoding="utf-8"), svg)
+
+
+class Tenavu(unittest.TestCase):
+    """The tenavu section shows the organization's own banner. Only the markup here is checked: nothing sees a
+    file renamed in tenavu/.github."""
+
+    def test_is_the_organization_banner_linked_to_its_site(self):
+        raw = "https://raw.githubusercontent.com/tenavu/.github/main/brand/svg"
+        self.assertIn(
+            '### tenavu\n\n<a href="https://tenavu.com/"><picture><source media="(prefers-color-scheme: dark)" '
+            f'srcset="{raw}/banner-dark.svg"><img src="{raw}/banner-light.svg" width="100%" '
+            'alt="tenavu: open-source building blocks for Mule 4"></picture></a>\n',
+            README,
+        )
+
+    def test_links_the_page_of_each_product(self):
+        section = README[README.index("### tenavu"): README.index("### Find me")]
+        self.assertEqual(
+            re.findall(r"https://tenavu\.com/([a-z]*)", section), ["", "logger", "errors", "audit", "skills", "tools", ""]
+        )
 
 
 class FindMe(unittest.TestCase):

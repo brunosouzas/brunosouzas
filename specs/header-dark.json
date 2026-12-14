@@ -1,0 +1,185 @@
+{
+  "id": "header-dark",
+  "format": "banner",
+  "title": "Bruno Souza, brunosouzas.com",
+  "description": "The slogan \"Code that runs for the problem you have.\" in three serif lines, beside the mark of brunosouzas, a chip with its letter cut out, on the traces of a circuit board.",
+  "background": "neutralDark",
+  "traces": [
+    {
+      "points": [
+        [
+          945.65,
+          112.5
+        ],
+        [
+          945.65,
+          60
+        ],
+        [
+          885.65,
+          0
+        ]
+      ]
+    },
+    {
+      "points": [
+        [
+          984,
+          112.5
+        ],
+        [
+          984,
+          60
+        ],
+        [
+          984,
+          0
+        ]
+      ]
+    },
+    {
+      "points": [
+        [
+          1022.35,
+          112.5
+        ],
+        [
+          1022.35,
+          60
+        ],
+        [
+          1082.35,
+          0
+        ]
+      ]
+    },
+    {
+      "points": [
+        [
+          945.65,
+          307.5
+        ],
+        [
+          945.65,
+          360
+        ],
+        [
+          885.65,
+          420
+        ]
+      ]
+    },
+    {
+      "points": [
+        [
+          984,
+          307.5
+        ],
+        [
+          984,
+          360
+        ],
+        [
+          984,
+          420
+        ]
+      ]
+    },
+    {
+      "points": [
+        [
+          1022.35,
+          307.5
+        ],
+        [
+          1022.35,
+          360
+        ],
+        [
+          1082.35,
+          420
+        ]
+      ]
+    },
+    {
+      "points": [
+        [
+          1081.5,
+          171.64999999999998
+        ],
+        [
+          1130,
+          171.64999999999998
+        ],
+        [
+          1200,
+          101.64999999999998
+        ]
+      ]
+    },
+    {
+      "points": [
+        [
+          1081.5,
+          210
+        ],
+        [
+          1160,
+          210
+        ]
+      ],
+      "pad": true
+    },
+    {
+      "points": [
+        [
+          1081.5,
+          248.35
+        ],
+        [
+          1130,
+          248.35
+        ],
+        [
+          1200,
+          318.35
+        ]
+      ]
+    },
+    {
+      "points": [
+        [
+          886.5,
+          210
+        ],
+        [
+          840,
+          210
+        ]
+      ],
+      "pad": true
+    }
+  ],
+  "pieces": [
+    {
+      "piece": "symbol",
+      "form": "part",
+      "x": 880,
+      "y": 106,
+      "scale": 6.5,
+      "surface": "dark"
+    },
+    {
+      "piece": "headline",
+      "x": 80,
+      "y": 142,
+      "size": 84,
+      "surface": "dark",
+      "lines": [
+        "Code that runs",
+        "for the problem",
+        "you have."
+      ]
+    }
+  ]
+}

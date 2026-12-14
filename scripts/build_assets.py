@@ -1,31 +1,18 @@
 #!/usr/bin/env python3
-"""Build the profile README images from the site's own artwork.
+"""Draw the README's project thumbnails, and check every image it shows.
 
-The source in assets/site/ is a copy from the brunosouzas.com repository, so
-the profile carries the same identity as the site (the v2 identity of the
-design system @brunosouzas/signwright). This script draws:
+- assets/projects/<name>.svg: the cover of each open source project the README
+  lists, with rounded corners. Its source, assets/site/<name>-card.svg, is a copy
+  of the cover brunosouzas.com shows on the project's page.
+- `thumbnail()` draws the same for each of the latest articles, for
+  scripts/update_articles.py.
 
-- assets/header.svg: the site's share image (assets-src/og/og-en.svg in the
-  brunosouzas.com repository, the source of its /og.image.png), unchanged: the
-  slogan, the symbol, the four category badges and the signature. Its slogan is
-  text in Source Serif 4, embedded in the image as the design system writes it
-  (see below); the README's alt text carries the name and the slogan.
-- assets/link-articles.svg and -dark.svg: the All articles button, in the
-  site's primary button shape and the design system's colours.
-
-The button's words are outlines (paths) drawn by scripts/glyphs.py from
-fonts/SourceSans3-Bold.ttf, a copy of the design system's face: an SVG shown
-through <img> cannot load a web font, and the files drawn here carry no CSS.
-
-The Find me icons are not drawn here: assets/design-system/ holds the design
-system's link icons as its cover command writes them (see AGENTS.md).
-
-It also holds the article thumbnail (the site's cover with rounded corners)
-that scripts/update_articles.py draws for each of the latest articles.
+The header and the Find me icons are not drawn here: assets/design-system/ holds
+them as the design system's cover command writes them (see AGENTS.md).
 
 GitHub shows README images through <img>, so every SVG is self-contained:
 no external references, no scripts, fixed colours, and no CSS except the one
-form the design system writes into the site's covers (its ADR 0008): a <style>
+form the design system writes into its images (its ADR 0008): a <style>
 that holds only @font-face rules whose fonts are embedded as data: URLs.
 `problems()` checks that rule, for these files and for the covers downloaded
 from the site.
@@ -36,39 +23,19 @@ Usage: python3 scripts/build_assets.py
 from __future__ import annotations
 
 import re
-import sys
 import xml.etree.ElementTree as ET
-from dataclasses import dataclass
 from html import escape
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-
-import glyphs  # noqa: E402
-
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "assets" / "site"
-OUTPUT = ROOT / "assets"
-FONT_FILE = ROOT / "fonts" / "SourceSans3-Bold.ttf"
+PROJECTS = ROOT / "assets" / "projects"
 
 SVG_NS = "http://www.w3.org/2000/svg"
 ET.register_namespace("", SVG_NS)
 
-# The design system's tokens (tokens/generated/tokens.json, 0.9.x), by token path.
-FONT = "'Source Sans 3', 'Helvetica Neue', Helvetica, Arial, sans-serif"  # font.sans
-RADIUS_PILL = 22  # radius.pill
-
-
-@dataclass(frozen=True)
-class Theme:
-    primary: str  # site.<theme>.primary, the site's primary button (.btn-primary)
-    on_primary: str  # its text: white on light, brand.dark.bg on dark (the site's text-dark)
-    accent: str  # brand.<theme>.accent
-
-
-LIGHT = Theme(primary="#121212", on_primary="#FFFFFF", accent="#E04E17")
-DARK = Theme(primary="#F1EEE8", on_primary="#121110", accent="#FF7A45")
-THEMES = (("", LIGHT), ("-dark", DARK))
+# The design system's font.sans, for a cover whose <text> inherits its family.
+FONT = "'IBM Plex Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif"
 
 FONT_FACE_BLOCK = re.compile(r"@font-face\s*\{([^{}]*)\}", re.IGNORECASE)
 CSS_URL = re.compile(r"url\(\s*['\"]?\s*([^'\")\s]*)", re.IGNORECASE)
@@ -166,10 +133,6 @@ def tag(element: ET.Element) -> str:
     return element.tag.rsplit("}", 1)[-1]
 
 
-def load(name: str) -> ET.Element:
-    return ET.parse(SOURCE / name).getroot()
-
-
 def drop_ns(markup: str) -> str:
     """ElementTree writes the default namespace on each fragment; the outer svg already declares it."""
     return markup.replace(f' xmlns="{SVG_NS}"', "")
@@ -189,102 +152,25 @@ def nested(root: ET.Element, x: float, y: float, width: float, height: float | N
     )
 
 
-def document(
-    width: float, height: float, prefix: str, title: str, desc: str, body: str, font_family: str | None = FONT
-) -> str:
-    """A whole SVG file; `font_family=None` for a drawing with no <text> to inherit it."""
-    family = f' font-family="{font_family}"' if font_family else ""
+def document(width: float, height: float, prefix: str, title: str, desc: str, body: str, font_family: str) -> str:
+    """A whole SVG file."""
     return (
         f'<svg xmlns="{SVG_NS}" width="{width:g}" height="{height:g}" viewBox="0 0 {width:g} {height:g}" '
-        f'role="img" aria-labelledby="{prefix}-t {prefix}-d"{family}>\n'
+        f'role="img" aria-labelledby="{prefix}-t {prefix}-d" font-family="{escape(font_family)}">\n'
         f'  <title id="{prefix}-t">{escape(title)}</title>\n'
         f'  <desc id="{prefix}-d">{escape(desc)}</desc>\n'
         f"{body}\n</svg>\n"
     )
 
 
-# Header ---------------------------------------------------------------------
-
-HEADER_SOURCE = "og-en.svg"
-
-
-def header() -> str:
-    """The site's share image as it is (1200x630, the Open Graph size), with its own description."""
-    image = load(HEADER_SOURCE)
-    desc = next((e.text or "" for e in image if tag(e) == "desc"), "").strip()
-    width, height = (float(v) for v in image.get("viewBox", "").split()[2:])
-    return document(width, height, "hd", "Bruno Souza, brunosouzas.com", desc, f"  {inner(image)}")
-
-
-# Button -----------------------------------------------------------------------
-
-LINK_H = 44  # drawn at the size the README shows it (height="44")
-OUTLINE = 2
-LABEL_SIZE = 17
-GAP = 10
-PAD = 20  # the site's .btn is px-5
-ARROW_W = 14
-
-
-@dataclass(frozen=True)
-class Link:
-    slug: str
-    label: str
-
-
-LINKS = [Link("articles", "All articles")]
-
-_font: glyphs.Font | None = None
-
-
-def label(text: str) -> glyphs.Line:
-    global _font
-    if _font is None:
-        _font = glyphs.Font(FONT_FILE)
-    return _font.line(text)
-
-
-def baseline() -> float:
-    """The label's baseline, centring Source Sans 3's cap height (660/1000) in the button."""
-    return round(LINK_H / 2 + 0.66 * LABEL_SIZE / 2, 2)
-
-
-def arrow(x: float, theme: Theme) -> str:
-    """A right arrow in the accent."""
-    y = LINK_H / 2
-    return (
-        f'<path d="M{x:g},{y:g} H{x + ARROW_W:g} M{x + ARROW_W - 5:g},{y - 5:g} L{x + ARROW_W:g},{y:g} '
-        f'L{x + ARROW_W - 5:g},{y + 5:g}" fill="none" stroke="{theme.accent}" stroke-width="2.5" '
-        f'stroke-linecap="round" stroke-linejoin="round"/>'
-    )
-
-
-def link(item: Link, theme: Theme) -> str:
-    """The primary button (the site's .btn-primary), with the accent arrow."""
-    words = label(item.label)
-    text_w = words.width(LABEL_SIZE)
-    half = OUTLINE / 2
-    text_x = PAD
-    width = round(text_x + text_w + GAP + ARROW_W + PAD)
-    fill, ink = theme.primary, theme.on_primary  # the primary button is outlined in its own fill colour
-    extra = arrow(round(text_x + text_w + GAP, 2), theme)
-    body = (
-        f'  <rect x="{half:g}" y="{half:g}" width="{width - OUTLINE:g}" height="{LINK_H - OUTLINE:g}" '
-        f'rx="{RADIUS_PILL - half:g}" fill="{fill}" stroke="{fill}" stroke-width="{OUTLINE}"/>\n'
-        f"  {extra}\n"
-        f"  {words.svg(round(text_x, 2), baseline(), LABEL_SIZE, ink)}"
-    )
-    return document(width, LINK_H, "lk", item.label, f"Button: {item.label}.", body, font_family=None)  # words are paths
-
-
-# Article thumbnail ----------------------------------------------------------------
+# Thumbnail ------------------------------------------------------------------
 
 COVER_W, COVER_H = 800, 420  # the site's cover canvas
 THUMB_RADIUS = 24  # the site's rounded cover corners, at cover scale
 
 
 def thumbnail(cover_svg: str, title: str) -> str:
-    """The article's cover with rounded corners, as the site lists it next to the title."""
+    """A cover with rounded corners, as the site lists it next to the title."""
     cover = ET.fromstring(cover_svg)
     cover_desc = next((e.text or "" for e in cover if tag(e) == "desc"), "").strip()
     body = (
@@ -292,31 +178,32 @@ def thumbnail(cover_svg: str, title: str) -> str:
         f"</clipPath></defs>\n"
         f'  <g clip-path="url(#pfa-c)">{nested(cover, 0, 0, COVER_W, COVER_H)}</g>'
     )
-    return document(COVER_W, COVER_H, "pfa", f"Cover: {title}", cover_desc or f"Cover of {title}.", body)
+    return document(COVER_W, COVER_H, "pfa", f"Cover: {title}", cover_desc or f"Cover of {title}.", body, FONT)
 
 
 # Files --------------------------------------------------------------------------
 
 
 def generated() -> dict[str, str]:
-    """Every file this script owns in assets/, by name."""
-    files = {"header.svg": header()}
-    for suffix, theme in THEMES:
-        for item in LINKS:
-            files[f"link-{item.slug}{suffix}.svg"] = link(item, theme)
-    return files
+    """Every file this script owns in assets/projects/, by name: one per cover in assets/site/."""
+    suffix = "-card.svg"
+    return {
+        f"{(name := cover.name.removesuffix(suffix))}.svg": thumbnail(cover.read_text(encoding="utf-8"), name)
+        for cover in sorted(SOURCE.glob(f"*{suffix}"))
+    }
 
 
 def main() -> None:
     files = generated()
+    PROJECTS.mkdir(parents=True, exist_ok=True)
     for name, content in files.items():
-        (OUTPUT / name).write_text(content, encoding="utf-8")
-        print(f"wrote assets/{name}")
-    # The top level of assets/ belongs to this script: drop what it no longer draws.
-    for old in sorted(OUTPUT.glob("*.svg")):
+        (PROJECTS / name).write_text(content, encoding="utf-8")
+        print(f"wrote assets/projects/{name}")
+    # assets/projects/ belongs to this script: drop what it no longer draws.
+    for old in sorted(PROJECTS.glob("*.svg")):
         if old.name not in files:
             old.unlink()
-            print(f"removed assets/{old.name}")
+            print(f"removed assets/projects/{old.name}")
 
 
 if __name__ == "__main__":
